@@ -1,0 +1,22 @@
+{
+  "name": "calculator-investment-mcp-server",
+  "version": "1.0.0",
+  "description": "Servidor MCP para cálculos matemáticos, financieros y análisis de inversiones",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": ["mcp", "calculator", "investment", "finance"],
+  "author": "Daniel",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
